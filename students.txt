@@ -1,0 +1,4 @@
+Alice,18,SD
+ob,20,ITS
+Dave,22,BUS
+Frank,30,SD
